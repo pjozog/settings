@@ -76,7 +76,7 @@
     "clock": {
         // "timezone": "America/New_York",
         "interval": 1,
-        "format": "{:%b %-d, %I:%M:%S %p %Z}",
+        "format": "{:%b %d, %I:%M:%S %p}",
         "tooltip-format": "{:%A, %B %d, %Y}" // {calendar} is unsupported in waybar 0.9.9 and crashes it
     },
     "cpu": {
